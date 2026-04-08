@@ -1,7 +1,8 @@
 print("Hello World")
 
 try:
-    age = int(input("Please input age: "))
-    print(f"Your date of birth is: {2024 - age}")
+    user_input = int(input("Please enter your age: "))
+    print(f"tvoj rok narodenia je: {2026 - user_input}")
+
 except:
-    print("prosím vlož číslo")
+    print("Prosim vloz cislo")
